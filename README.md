@@ -14,9 +14,9 @@ To test your implementation, run `go test -v` inside of the `client_test` direct
 
 Fill in this section with the student IDs of all the members in your project group.
 
-Partner 1 Name:
+Partner 1 Name: Asher Colman
 
-Partner 1 SID:
+Partner 1 SID: 3041246484
 
 Partner 1 Email:
 
