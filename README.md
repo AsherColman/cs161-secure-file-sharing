@@ -1,31 +1,71 @@
-# Project 2 Starter Code
+# Secure File Storage and Sharing System
 
-This repository contains the starter code for Project 2!
+**University of California, Berkeley | CS 161: Computer Security | Fall 2026**
 
-For comprehensive documentation, see the Project 2 Spec (https://cs161.org/proj2/).
+A secure file storage and sharing system developed in Go, designed to protect user data against untrusted storage infrastructure and unauthorized access.
 
-A friendly request: please do not make your solution public!
+## Project Overview
 
-Write your implementation in `client/client.go` and your integration tests in `client_test/client_test.go`. Optionally, you can also use `client/client_unittest.go` to write unit tests (e.g: to test your helper functions).
+This project explores the application of cryptographic primitives and security principles to the design of a secure multi-user file management system.
 
-To test your implementation, run `go test -v` inside of the `client_test` directory. This will run all tests in both `client/client_unittest.go` and `client_test/client_test.go`.
+## Key Features
 
-## Project Members
+- User registration and authentication
+- Encrypted file storage and retrieval
+- Efficient file appending
+- Secure file sharing through invitations
+- Access control and permission management
+- File access revocation
+- Data confidentiality and integrity
+- Detection of unauthorized data modification
 
-Fill in this section with the student IDs of all the members in your project group.
+## Technologies & Technical Skills
 
-Partner 1 Name: Asher Colman
+- **Language:** Go (Golang)
+- **Cryptography:** Symmetric and asymmetric encryption, hashing, digital signatures, message authentication
+- **Computer Security:** Authentication, authorization, key management, threat modeling
+- **Software Engineering:** Backend development, automated testing, modular design
+- **Tools:** Git, GitHub, Go Modules
 
-Partner 1 SID: 3041246484
+## Repository Structure
 
-Partner 1 Email:
+| File or Directory | Description |
+|---|---|
+| [client](./client) | Core secure file-sharing implementation |
+| [client_test](./client_test) | Integration and security testing |
+| go.mod | Go module configuration |
+| go.sum | Dependency verification |
+| CHANGELOG.md | Course-provided project change history |
 
-Partner 2 Name (if applicable):
+## Testing
 
-Partner 2 SID (if applicable):
+To run the automated test suite:
 
-Partner 2 Email (if applicable):
+    cd client_test
+    go test -v
 
-Also add a link to this repo below (should start with https://github.com/cs161-students/).
+The test suite evaluates the functionality and security properties of the implementation.
 
-Link to this Github repo: https://github.com/cs161-students/cs161-fa26-project-2-ashercolman-cal
+## Course Documentation
+
+[CS 161 Project 2 Specification](https://cs161.org/proj2/)
+
+## Development History
+
+This repository preserves the original Git commit history and contributor attribution from the UC Berkeley CS 161 coursework repository.
+
+## Academic Integrity
+
+This private repository is maintained for personal reference and authorized professional review.
+
+Course-provided starter code and instructional materials remain attributable to their original authors. Assignment solutions must not be made public or distributed without authorization.
+
+## Author
+
+**Asher Colman**
+
+Data Science, University of California, Berkeley
+
+Domain Emphasis: Economics
+
+[LinkedIn](https://www.linkedin.com/in/ashercolman/) | [GitHub](https://github.com/AsherColman)
